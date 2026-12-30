@@ -1,0 +1,9 @@
+.log/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+session/
+database/contacts.json
+database/groups.json
+database/saran.txt
+.env

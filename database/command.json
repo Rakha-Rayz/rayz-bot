@@ -1,0 +1,98 @@
+{
+    "general": {
+        "menu": {
+            "name": "📋 Menu",
+            "desc": "Menampilkan daftar menu bot",
+            "id": "#menu"
+        },
+        "ping": {
+            "name": "⚡ Ping",
+            "desc": "Cek status dan kecepatan respon bot",
+            "id": "#ping"
+        },
+        "saran": {
+            "name": "💡 Saran",
+            "desc": "Kirim masukan atau saran untuk pengembangan bot",
+            "id": "#saran"
+        }
+    },
+    "tool": {
+        "sticker": {
+            "name": "🖼️ Sticker",
+            "desc": "Ubah gambar atau video menjadi stiker",
+            "id": "#s"
+        },
+        "brat": {
+            "name": "✨ Brat",
+            "desc": "Buat stiker teks bergaya brat",
+            "id": "#brat"
+        },
+        "smeme": {
+            "name": "😹 Smeme",
+            "desc": "Buat stiker meme dengan teks atas/bawah",
+            "id": "#smeme"
+        },
+        "stickeraudio": {
+            "name": "📼 Sticker Audio",
+            "desc": "Ubah video menjadi stiker animasi bersuara",
+            "id": "#sa"
+        },
+        "pin": {
+            "name": "📌 Pinterest",
+            "desc": "Cari dan unduh gambar dari Pinterest",
+            "id": "#pin"
+        },
+        "tt": {
+            "name": "🎵 Tiktok",
+            "desc": "Unduh Video Tiktok menggunakan Link!",
+            "id": "#tt"
+        },
+        "capcut": {
+            "name": "🎥 Capcut",
+            "desc": "Unduh Video Capcut menggunakan Link",
+            "id": "#capcut"
+        }
+    },
+    "admin": {
+        "admin": {
+            "name": "👨🏻‍💻 Admin",
+            "desc": "Jadikan anggota sebagai admin grup",
+            "id": "#admin"
+        },
+        "close": {
+            "name": "🔒 Close",
+            "desc": "Tutup grup agar hanya admin yang bisa mengirim pesan",
+            "id": "#close"
+        },
+        "del": {
+            "name": "🗑️ Delete",
+            "desc": "Hapus pesan yang dibalas",
+            "id": "#del"
+        },
+        "newicon": {
+            "name": "📁 New Icon",
+            "desc": "Ubah foto profil grup",
+            "id": "#icon"
+        },
+        "open": {
+            "name": "🔓 Open",
+            "desc": "Buka grup agar semua anggota bisa mengirim pesan",
+            "id": "#open"
+        },
+        "redesk": {
+            "name": "✏️ Re-Desk",
+            "desc": "Ubah deskripsi grup",
+            "id": "#redesk"
+        },
+        "rename": {
+            "name": "✏️ Re-Name",
+            "desc": "Ubah nama grup",
+            "id": "#rename"
+        },
+        "unadmin": {
+            "name": "🚫 Un-Admin",
+            "desc": "Turunkan admin menjadi anggota biasa",
+            "id": "#unadmin"
+        }
+    }
+}

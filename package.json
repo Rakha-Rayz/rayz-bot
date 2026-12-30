@@ -1,0 +1,30 @@
+{
+    "name": "rayz",
+    "version": "0.3.1-Beta",
+    "description": "Bot WhatsApp dengan Localhost Web Dashboard",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "dashboard": "node dashboard/server.js",
+        "dashboard:build": "npm --prefix frontend run build"
+    },
+    "keywords": [
+        "bot",
+        "whatsapp"
+    ],
+    "author": "Rakha",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "@napi-rs/canvas": "^1.0.13",
+        "@rexxhayanasi/elaina-baileys": "^1.4.7",
+        "@tobyg74/tiktok-api-dl": "^1.0.1",
+        "chalk": "^4.1.2",
+        "dotenv": "^18.0.10",
+        "fluent-ffmpeg": "^2.1.3",
+        "node-webpmux": "^3.2.1",
+        "pino": "^10.4.0",
+        "qrcode-terminal": "^0.12.0",
+        "spotify-url-info": "^3.3.3"
+    }
+}
